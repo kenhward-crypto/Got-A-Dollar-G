@@ -6,7 +6,7 @@ import { Resend } from "resend";
 
 // Initialize Stripe (will fail gracefully if no key)
 const stripe = process.env.STRIPE_SECRET_KEY
-  ? new Stripe(process.env.STRIPE_SECRET_KEY, { apiVersion: "2024-06-20" })
+  ? new Stripe(process.env.STRIPE_SECRET_KEY)
   : null;
 
 // Initialize Resend (will fail gracefully if no key)
@@ -224,9 +224,9 @@ export async function registerRoutes(
       // Send notification emails
       const metadata = session.metadata || {};
       await sendNotificationEmails(
-        metadata.name || undefined,
-        metadata.userEmail || undefined,
-        metadata.friendEmail || undefined
+        metadata.name || "",
+        metadata.userEmail,
+        metadata.friendEmail
       );
 
       res.json({

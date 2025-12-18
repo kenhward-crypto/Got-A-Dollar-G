@@ -44,7 +44,7 @@ export function WasteForm() {
   const createCheckoutMutation = useMutation({
     mutationFn: async () => {
       const response = await apiRequest("POST", "/api/checkout", formData);
-      return response as { url: string; sessionId: string };
+      return response.json() as Promise<{ url: string; sessionId: string }>;
     },
     onSuccess: (data) => {
       if (data.url) {
