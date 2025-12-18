@@ -1,0 +1,59 @@
+System Prompt: Build a full-stack web application using Next.js, Tailwind CSS, and Stripe.
+
+1. Theme & Tone
+Name: "WastedBucks" (or "Gimme a Dollar").
+
+Design Style: "Corporate Brutalism"—heavy black borders (4px), high-contrast background (e.g., bright yellow or neon green), bold sans-serif fonts, and aggressive, "shame-based" humor.
+
+The Hook: A giant, bold headline: "Gimme a Dollar." Subheader: "You get nothing but a 10-second 'Thank You' animation. It’s objectively a waste of money."
+
+2. The Proposition & Legal Clarity
+Homepage Disclaimer: Must explicitly state: "Pay $1.00 for a one-time 10-second digital performance. You will not receive a file, a service of value, or a tax receipt. You are literally throwing money away. We might even spend it on something stupid."
+
+Footer & Terms Page: Must include the "As-Is" Performance Clause: "Payment is for the triggering of a server-side event (the attempt to send an email and the attempt to render an animation). We do not guarantee playback on all devices or connection speeds or if the email fails to send/be received. No refunds will be issued for 'missing' the animation. The value is in the act of wasting the dollar, not the viewing of the content."
+
+3. Features
+The 'Waste' Portal: A form where users enter:
+
+Name: (For the Wall of Wasters).
+
+Country: (For the National Leaderboard).
+
+Reason for Wasting: Use a field with dynamic placeholders like: "I have more money than sense," "I wanted to annoy my ex via email," or "I'm testing if my card still works."
+
+Dedication: "Who are you blaming for this?" fields for 'Your Email' and 'Friend’s Email'.
+
+Anti-Spam Checkbox: A mandatory checkbox stating: "I confirm I have a personal relationship with the recipient and they won't report this as spam."
+
+Live Stats: * The Wall of Shame: A scrolling list showing names and reasons of recent "Wasters."
+
+The National Leaderboard: A table showing which countries have wasted the most dollars.
+
+Live Counter: A prominent display of "Total Dollars Successfully Wasted."
+
+4. Payment & Logic
+Stripe Integration: Create a "Waste $1.00" button. It must trigger a Stripe Checkout session for a $1.00 digital product named "A Digital High Five" (categorized as a Digital Performance Access Fee).
+
+Post-Payment (The Reward): Upon successful payment, redirect the user to a /thanks page.
+
+This page must play a high-quality, hilarious 10-second CSS or Lottie animation (e.g., a dancing taco, a raining dollar bill, or a "Certified Legend" badge).
+
+The page must automatically expire or redirect back to the home page after the 10-second performance concludes.
+
+Performance Disclaimer on page: "This performance is transient. No downloads provided. If your internet fails and you miss it, the dollar is still gone. That's the risk of being a big spender."
+
+5. Automated Email Dedication
+Trigger: Upon successful payment, use Resend or SendGrid to send two emails (User and Friend).
+
+Content: Randomize "Stupid Use" lines for the body, e.g.:
+
+"Your dollar just covered 1/5 of a coffee I’m about to spill, gratias."
+
+"This dollar is being put toward a single gold-plated paperclip."
+
+"I’m using your dollar to pay someone to tell me I look 'okay' today."
+
+Required Footer: Every email must include: "You received this because [User Name] paid $1.00 to annoy you. This is a one-time joke email."
+
+6. Legal Page (/terms)
+Precise Language: "Non-refundable. No tangible goods delivered. Not a charity. By paying, you acknowledge you are getting nothing but a brief moment of amusement and an email sent to a friend."
