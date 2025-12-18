@@ -6,9 +6,12 @@ export default {
   theme: {
     extend: {
       borderRadius: {
-        lg: ".5625rem", /* 9px */
-        md: ".375rem", /* 6px */
-        sm: ".1875rem", /* 3px */
+        lg: "0rem", /* Brutalist: no rounding */
+        md: "0rem", /* Brutalist: no rounding */
+        sm: "0rem", /* Brutalist: no rounding */
+      },
+      borderWidth: {
+        '4': '4px', /* Brutalist thick borders */
       },
       colors: {
         // Flat / base colors (regular buttons)
