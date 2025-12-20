@@ -128,7 +128,7 @@ export function WasteForm() {
             Dedication (Optional)
           </h3>
           <p className="text-muted-foreground text-xs mb-4">
-            Want to blame someone for this? We'll send them a notification email.
+            Want to dedicate this waste to someone? We'll send them a notification email.
           </p>
 
           <div className="flex flex-col gap-4">
@@ -149,7 +149,7 @@ export function WasteForm() {
 
             <div className="flex flex-col gap-2">
               <Label htmlFor="friendEmail" className="font-bold uppercase text-xs tracking-wide">
-                Friend's Email (Who are you blaming?)
+                Friend's Email (Who deserves to know a dollar died for them?)
               </Label>
               <Input
                 id="friendEmail"

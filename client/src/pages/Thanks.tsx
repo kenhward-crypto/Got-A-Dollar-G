@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useLocation, useSearch } from "wouter";
 import { useQuery } from "@tanstack/react-query";
 import { DollarSign, Award, PartyPopper, Clock } from "lucide-react";
+import { SocialShare } from "@/components/SocialShare";
 
 export default function Thanks() {
   const [, setLocation] = useLocation();
@@ -157,6 +158,9 @@ export default function Thanks() {
             {countdown}s
           </div>
         </div>
+
+        {/* Social Sharing */}
+        <SocialShare />
 
         {/* Disclaimer */}
         <div className="mt-12 max-w-2xl border-4 border-[#FFFF00] p-6 text-center">

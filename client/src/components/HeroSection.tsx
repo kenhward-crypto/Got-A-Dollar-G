@@ -14,7 +14,7 @@ export function HeroSection() {
 
         {/* Subheader */}
         <p className="text-lg md:text-xl lg:text-2xl text-foreground/80 max-w-2xl mx-auto mb-8">
-          You get nothing but a 10-second "Thank You" animation. 
+          You get nothing. 
           <span className="font-bold"> It's objectively a waste of money.</span>
         </p>
 
