@@ -1,0 +1,45 @@
+System Prompt: Update the WastedBucks application with the following core changes:
+
+1. Removal of Email/Backend Services:
+
+Completely remove all Resend API logic and the RESEND_API_KEY requirement.
+
+Home Page Form: Delete the "Your Email" and "Friend's Email" fields.
+
+Keep: The "Recipient Name" field (now used for the Certificate dedication).
+
+2. The "Jackpot" Success Page (/thanks):
+
+Visuals: Replace the current confetti with a high-energy "Pokie Win" sequence. Center a 3D-style "Money Bag" or "Gold Coin" character using CSS animations to "pop" and dance.
+
+Timeline: The main "Mega Win" character animation lasts exactly 20 seconds. After 20 seconds, the character stays on screen in a static pose, while a background confetti effect continues indefinitely.
+
+Audio: > * Implement a loud, royalty-free "Jackpot" sound effect and a looping "Winning Chime."
+
+Add a "Mute/Unmute" toggle in the corner of the success page.
+
+Buttons: > * "Replay Animation" button to trigger the 20-second sequence again.
+
+"I have more money to waste" button that links back to the Home page.
+
+3. Image Certificate Generation:
+
+Add a button: "Download Official Certificate of Waste".
+
+Use a library like html-to-image or canvas to generate a downloadable PNG.
+
+Certificate Content: > * WastedBucks Logo and a unique Serial Number (e.g., #WB-XXXXX).
+
+Text: "This certifies that [User Name] successfully threw away $1.00 on [Current Date] for the reason: [User's Reason]."
+
+Footer: A random "Stupid Fact" (e.g., "This dollar could have bought 1% of a mediocre steak.")
+
+4. Social Media Suite:
+
+Homepage Footer: Add sharing buttons (FB, X, LinkedIn, WhatsApp, Email).
+
+Message: "I’m about to do something incredibly stupid. Check out WastedBucks - the world's most honest waste of money."
+
+Success Page: Update the Facebook sharing logic to: "I just wasted $1.00 on WastedBucks - the most honest waste of money on the internet. Join me in doing absolutely nothing."
+
+5. Design Standards: > * Maintain Corporate Brutalist style: 4px solid black borders, #FFFF00 (Neon Yellow) backgrounds for buttons, and bold uppercase headers.
