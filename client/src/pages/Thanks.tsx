@@ -1,11 +1,10 @@
 import { useEffect, useState, useRef } from "react";
-import { useLocation, useSearch } from "wouter";
+import { Link, useSearch } from "wouter";
 import { useQuery } from "@tanstack/react-query";
-import { Volume2, VolumeX, RotateCcw, Home, Award } from "lucide-react";
+import { Volume2, VolumeX, Home } from "lucide-react";
 import { SocialShare } from "@/components/SocialShare";
 
 export default function Thanks() {
-  const [, setLocation] = useLocation();
   const searchString = useSearch();
   const [animationActive, setAnimationActive] = useState(true);
   const [isMuted, setIsMuted] = useState(false);
@@ -33,20 +32,29 @@ export default function Thanks() {
 
   // Audio initialization
   useEffect(() => {
-    jackpotAudio.current = new Audio("https://cdn.pixabay.com/audio/2022/03/15/audio_732a93325c.mp3"); // Royalty free jackpot
-    chimeAudio.current = new Audio("https://cdn.pixabay.com/audio/2021/08/04/audio_0625c1539c.mp3"); // Winning chime
-    chimeAudio.current.loop = true;
+    const jackpot = new Audio("https://cdn.pixabay.com/audio/2022/03/15/audio_732a93325c.mp3");
+    const chime = new Audio("https://cdn.pixabay.com/audio/2021/08/04/audio_0625c1539c.mp3");
+    chime.loop = true;
+
+    jackpotAudio.current = jackpot;
+    chimeAudio.current = chime;
 
     if (!isMuted) {
-      jackpotAudio.current.play().catch(e => console.log("Audio play blocked by browser"));
-      chimeAudio.current.play().catch(e => console.log("Audio play blocked by browser"));
+      jackpot.play().catch(e => console.log("Audio play blocked", e));
+      chime.play().catch(e => console.log("Audio play blocked", e));
     }
 
     return () => {
-      jackpotAudio.current?.pause();
-      if (jackpotAudio.current) jackpotAudio.current.currentTime = 0;
-      chimeAudio.current?.pause();
-      if (chimeAudio.current) chimeAudio.current.currentTime = 0;
+      // Nuclear cleanup to ensure audio stops immediately on navigation
+      jackpot.pause();
+      jackpot.src = "";
+      jackpot.load();
+      chime.pause();
+      chime.src = "";
+      chime.load();
+      
+      jackpotAudio.current = null;
+      chimeAudio.current = null;
     };
   }, []);
 
@@ -65,14 +73,6 @@ export default function Thanks() {
       return () => clearTimeout(timer);
     }
   }, [animationActive]);
-
-  const handleReplay = () => {
-    setAnimationActive(true);
-    if (jackpotAudio.current) {
-      jackpotAudio.current.currentTime = 0;
-      jackpotAudio.current.play();
-    }
-  };
 
   return (
     <div className="min-h-screen bg-black text-white relative overflow-hidden flex flex-col items-center justify-center font-mono">
@@ -116,14 +116,15 @@ export default function Thanks() {
 
         {/* Action Buttons */}
         <div className="mt-12 flex flex-wrap gap-4 justify-center">
-          <button
-            onClick={() => setLocation("/")}
-            className="flex items-center gap-2 bg-white text-black font-black uppercase px-6 py-3 border-4 border-black hover:bg-[#FFFF00] transition-colors"
-            data-testid="button-home"
-          >
-            <Home className="w-6 h-6" />
-            I have more money to waste
-          </button>
+          <Link href="/">
+            <a
+              className="flex items-center gap-2 bg-white text-black font-black uppercase px-6 py-3 border-4 border-black hover:bg-[#FFFF00] transition-colors"
+              data-testid="button-home"
+            >
+              <Home className="w-6 h-6" />
+              I have more money to waste
+            </a>
+          </Link>
         </div>
       </div>
 
@@ -140,10 +141,6 @@ export default function Thanks() {
       <div className="fixed bottom-0 left-0 w-full p-4 bg-black/80 backdrop-blur-sm border-t-4 border-[#FFFF00] z-20 flex justify-center">
         <SocialShare />
       </div>
-
-      {/* Hidden Audio Elements for legacy support if needed */}
-      <audio ref={jackpotAudio} />
-      <audio ref={chimeAudio} />
     </div>
   );
 }
