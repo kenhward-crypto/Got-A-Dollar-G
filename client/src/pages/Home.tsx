@@ -27,6 +27,17 @@ export default function Home() {
             {/* Waste Form */}
             <div>
               <WasteForm />
+              <div className="mt-8 pt-8 border-t-4 border-black">
+                <h3 className="text-2xl font-black uppercase mb-4">Preview Animation</h3>
+                <p className="mb-4 font-bold">Want to see what you get for your dollar? Check the preview below.</p>
+                <a 
+                  href="/thanks" 
+                  className="inline-block bg-black text-white px-8 py-4 font-black uppercase hover:bg-yellow-400 hover:text-black transition-colors border-4 border-black"
+                  data-testid="link-preview-animation"
+                >
+                  Watch Preview
+                </a>
+              </div>
             </div>
 
             {/* Stats Column */}
