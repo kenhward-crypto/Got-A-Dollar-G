@@ -34,33 +34,47 @@ export default function Thanks() {
   useEffect(() => {
     const jackpot = new Audio("https://cdn.pixabay.com/audio/2022/03/15/audio_732a93325c.mp3");
     const chime = new Audio("https://cdn.pixabay.com/audio/2021/08/04/audio_0625c1539c.mp3");
+    
+    // Set properties before storing in ref
     chime.loop = true;
-
+    
     jackpotAudio.current = jackpot;
     chimeAudio.current = chime;
 
-    // Start playback
     const startAudio = async () => {
+      if (isMuted) return;
+      
       try {
-        if (!isMuted) {
-          await jackpot.play();
-          await chime.play();
-        }
+        // Attempt playback
+        await jackpot.play();
+        await chime.play();
       } catch (e) {
-        console.log("Audio play blocked", e);
+        console.log("Audio play blocked - waiting for interaction", e);
+        
+        // Setup one-time listener to start audio on first user interaction
+        const handleFirstInteraction = async () => {
+          try {
+            await jackpot.play();
+            await chime.play();
+            window.removeEventListener('click', handleFirstInteraction);
+            window.removeEventListener('touchstart', handleFirstInteraction);
+          } catch (playError) {
+            console.error("Interaction play failed", playError);
+          }
+        };
+
+        window.addEventListener('click', handleFirstInteraction);
+        window.addEventListener('touchstart', handleFirstInteraction);
       }
     };
     
     startAudio();
 
     return () => {
-      // Nuclear cleanup to ensure audio stops immediately on navigation
       jackpot.pause();
       jackpot.src = "";
-      jackpot.load();
       chime.pause();
       chime.src = "";
-      chime.load();
       
       jackpotAudio.current = null;
       chimeAudio.current = null;
@@ -116,7 +130,7 @@ export default function Thanks() {
         
         <div className="mt-8 text-center space-y-4">
           <h1 className="text-6xl md:text-8xl font-black text-[#FFFF00] uppercase italic animate-pulse">
-            MEGA WIN!
+            THANK YOU!
           </h1>
           <p className="text-2xl font-bold bg-[#FFFF00] text-black px-4 py-2 uppercase transform -rotate-2">
             YOU SUCCESSFULLY WASTED $1.00
@@ -126,13 +140,13 @@ export default function Thanks() {
         {/* Action Buttons */}
         <div className="mt-12 flex flex-wrap gap-4 justify-center">
           <Link href="/">
-            <a
-              className="flex items-center gap-2 bg-white text-black font-black uppercase px-6 py-3 border-4 border-black hover:bg-[#FFFF00] transition-colors"
+            <div
+              className="flex items-center gap-2 bg-white text-black font-black uppercase px-6 py-3 border-4 border-black hover:bg-[#FFFF00] cursor-pointer transition-colors"
               data-testid="button-home"
             >
               <Home className="w-6 h-6" />
               I have more money to waste
-            </a>
+            </div>
           </Link>
         </div>
       </div>
