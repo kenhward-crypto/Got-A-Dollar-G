@@ -24,8 +24,6 @@ export const wasters = pgTable("wasters", {
   reason: text("reason"),
   country: text("country"),
   countryCode: text("country_code"),
-  userEmail: text("user_email"),
-  friendEmail: text("friend_email"),
   stripeSessionId: text("stripe_session_id"),
   amount: integer("amount").default(100), // in cents
   createdAt: timestamp("created_at").defaultNow().notNull(),

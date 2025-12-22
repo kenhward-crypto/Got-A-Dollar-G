@@ -28,8 +28,6 @@ export function WasteForm() {
   const [formData, setFormData] = useState({
     name: "",
     reason: "",
-    userEmail: "",
-    friendEmail: "",
     antiSpamConfirmed: false,
   });
 
@@ -62,21 +60,8 @@ export function WasteForm() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    
-    // Validate email consent if friend email provided
-    if (formData.friendEmail && !formData.antiSpamConfirmed) {
-      toast({
-        title: "Confirmation Required",
-        description: "Please confirm you have a personal relationship with the recipient",
-        variant: "destructive",
-      });
-      return;
-    }
-    
     createCheckoutMutation.mutate();
   };
-
-  const showEmailConsent = formData.friendEmail.length > 0;
 
   return (
     <section className="bg-card border-4 border-foreground p-6 md:p-8">
@@ -119,72 +104,6 @@ export function WasteForm() {
             className="bg-white dark:bg-black border-4 border-foreground font-medium min-h-[80px]"
             data-testid="input-reason"
           />
-        </div>
-
-        {/* Email Section */}
-        <div className="border-4 border-foreground/50 p-4 bg-muted/20">
-          <h3 className="font-black uppercase text-sm mb-4 flex items-center gap-2">
-            <Send className="w-4 h-4" />
-            Dedication (Optional)
-          </h3>
-          <p className="text-muted-foreground text-xs mb-4">
-            Want to dedicate this waste to someone? We'll send them a notification email.
-          </p>
-
-          <div className="flex flex-col gap-4">
-            <div className="flex flex-col gap-2">
-              <Label htmlFor="userEmail" className="font-bold uppercase text-xs tracking-wide">
-                Your Email
-              </Label>
-              <Input
-                id="userEmail"
-                type="email"
-                placeholder="you@example.com"
-                value={formData.userEmail}
-                onChange={(e) => setFormData({ ...formData, userEmail: e.target.value })}
-                className="bg-white dark:bg-black border-4 border-foreground font-medium"
-                data-testid="input-user-email"
-              />
-            </div>
-
-            <div className="flex flex-col gap-2">
-              <Label htmlFor="friendEmail" className="font-bold uppercase text-xs tracking-wide">
-                Friend's Email (Who deserves to know a dollar died for them?)
-              </Label>
-              <Input
-                id="friendEmail"
-                type="email"
-                placeholder="friend@example.com"
-                value={formData.friendEmail}
-                onChange={(e) => setFormData({ ...formData, friendEmail: e.target.value })}
-                className="bg-white dark:bg-black border-4 border-foreground font-medium"
-                data-testid="input-friend-email"
-              />
-            </div>
-
-            {/* Anti-Spam Consent */}
-            {showEmailConsent && (
-              <div className="flex items-start gap-3 p-4 bg-background/50 border-4 border-foreground">
-                <Checkbox
-                  id="antiSpam"
-                  checked={formData.antiSpamConfirmed}
-                  onCheckedChange={(checked) => 
-                    setFormData({ ...formData, antiSpamConfirmed: checked === true })
-                  }
-                  className="mt-1"
-                  data-testid="checkbox-anti-spam"
-                />
-                <div className="flex flex-col gap-1">
-                  <Label htmlFor="antiSpam" className="font-bold text-sm cursor-pointer">
-                    Anti-Spam Confirmation
-                  </Label>
-                  <p className="text-xs text-muted-foreground">
-                    I confirm I have a personal relationship with the recipient and they won't report this as spam.
-                  </p>
-                </div>
-              </div>
-            )}
-          </div>
         </div>
 
         {/* Submit Button */}
