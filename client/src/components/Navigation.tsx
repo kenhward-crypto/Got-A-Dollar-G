@@ -37,7 +37,7 @@ export function Navigation() {
               data-testid="link-home"
             >
               <DollarSign className="w-6 h-6" />
-              WASTEDBUCKS
+              GOT A DOLLAR G
             </span>
           </Link>
 

@@ -107,6 +107,7 @@ export async function registerRoutes(
         mode: "payment",
         success_url: `${req.protocol}://${req.get("host")}/thanks?session_id={CHECKOUT_SESSION_ID}`,
         cancel_url: `${req.protocol}://${req.get("host")}/`,
+        statement_descriptor: "GOT-A-DOLLAR-G",
         metadata: {
           name: name || "",
           reason: reason || "",

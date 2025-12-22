@@ -10,7 +10,7 @@ export function Footer() {
           <div className="flex flex-col gap-4">
             <div className="flex items-center gap-2 text-[#FFFF00] font-black text-xl uppercase">
               <DollarSign className="w-6 h-6" />
-              WASTEDBUCKS
+              GOT A DOLLAR G
             </div>
             <p className="text-white/70 text-sm">
               The world's most honest waste of money. We don't pretend you're getting anything valuable.
@@ -60,7 +60,7 @@ export function Footer() {
 
         <div className="border-t border-[#FFFF00]/30 mt-8 pt-8 text-center">
           <p className="text-white/50 text-xs uppercase tracking-wide">
-            &copy; {new Date().getFullYear()} WastedBucks. All rights reserved. Your dollar? Not so much.
+            &copy; 2025 GOTADOLARG.COM. All rights reserved. Your dollar? Not so much.
           </p>
         </div>
       </div>

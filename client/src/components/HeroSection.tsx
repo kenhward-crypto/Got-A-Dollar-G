@@ -9,7 +9,7 @@ export function HeroSection() {
           className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black uppercase tracking-tight text-foreground mb-6"
           data-testid="text-headline"
         >
-          GIMME A DOLLAR
+          GOT A DOLLAR G
         </h1>
 
         {/* Subheader */}

@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 
 export function SocialShare() {
   const shareUrl = typeof window !== "undefined" ? window.location.href : "";
-  const shareText = "I just wasted $1.00 on WastedBucks - the most honest waste of money on the internet. Join me in doing absolutely nothing.";
+  const shareText = "I just wasted $1.00 on GOT A DOLLAR G - the most honest waste of money on the internet. Join me in doing absolutely nothing.";
 
   const shares = [
     {
