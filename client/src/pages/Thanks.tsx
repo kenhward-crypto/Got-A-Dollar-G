@@ -44,7 +44,9 @@ export default function Thanks() {
 
     return () => {
       jackpotAudio.current?.pause();
+      if (jackpotAudio.current) jackpotAudio.current.currentTime = 0;
       chimeAudio.current?.pause();
+      if (chimeAudio.current) chimeAudio.current.currentTime = 0;
     };
   }, []);
 
