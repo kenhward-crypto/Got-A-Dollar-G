@@ -115,15 +115,6 @@ export default function Thanks() {
         {/* Action Buttons */}
         <div className="mt-12 flex flex-wrap gap-4 justify-center">
           <button
-            onClick={handleReplay}
-            className="flex items-center gap-2 bg-[#FFFF00] text-black font-black uppercase px-6 py-3 border-4 border-black hover:bg-white transition-colors"
-            data-testid="button-replay"
-          >
-            <RotateCcw className="w-6 h-6" />
-            Replay Animation
-          </button>
-          
-          <button
             onClick={() => setLocation("/")}
             className="flex items-center gap-2 bg-white text-black font-black uppercase px-6 py-3 border-4 border-black hover:bg-[#FFFF00] transition-colors"
             data-testid="button-home"
