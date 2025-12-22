@@ -39,10 +39,19 @@ export default function Thanks() {
     jackpotAudio.current = jackpot;
     chimeAudio.current = chime;
 
-    if (!isMuted) {
-      jackpot.play().catch(e => console.log("Audio play blocked", e));
-      chime.play().catch(e => console.log("Audio play blocked", e));
-    }
+    // Start playback
+    const startAudio = async () => {
+      try {
+        if (!isMuted) {
+          await jackpot.play();
+          await chime.play();
+        }
+      } catch (e) {
+        console.log("Audio play blocked", e);
+      }
+    };
+    
+    startAudio();
 
     return () => {
       // Nuclear cleanup to ensure audio stops immediately on navigation
