@@ -1,0 +1,41 @@
+1. Removal of Email/Resend:
+
+Completely remove the Resend API integration and all dedication email logic.
+
+Remove the "Dedication" email input fields from the homepage form. Keep the "Recipient Name" for the certificate, but delete the email fields.
+
+2. High-Impact 20-Second "Win" Animation:
+
+Replace the current confetti with a "Pokie/Slot Machine Win" sequence.
+
+Visuals: Use a central 3D-style character (e.g., a dancing 3D gold coin or a "Money Bag" character) that pops out of the screen using CSS transforms/scale.
+
+Audio: Add a loud, celebratory "Jackpot" sound effect (use a royalty-free URL) and a looping "win" chime.
+
+Timeline: Main celebration lasts 20 seconds. After 20 seconds, the character stops dancing but stays on screen, and the background confetti continues indefinitely.
+
+Navigation: Do not auto-redirect. Instead, add a prominent button: "I have more money to waste (Return to Home)".
+
+3. Social Sharing Update:
+
+Post-Waste Message (Success Page): Update the Facebook share message to: "I just wasted $1.00 on WastedBucks - the most honest waste of money on the internet. Join me in doing absolutely nothing."
+
+Pre-Waste Sharing (Main Page): Add the same sharing suite (FB, X, LinkedIn, WhatsApp, Email) to the footer of the homepage.
+
+Pre-Waste Message: "I’m about to do something incredibly stupid. Check out WastedBucks - the world's most honest waste of money."
+
+4. The "Certificate of Waste" (Image Generation):
+
+Create a button: "Download my Official Certificate of Waste".
+
+When clicked, generate a PNG image containing:
+
+The WastedBucks logo.
+
+A unique "Serial Number" (e.g., #WB-84729).
+
+The text: "This certifies that [User Name] successfully threw away $1.00 on [Current Date] for the reason: [User's Reason]."
+
+Include a random "Stupid Fact" at the bottom (e.g., "This dollar could have bought 4 minutes of a parking meter, but you chose this instead.").
+
+5. Visual Style: > * Ensure all new buttons follow the Corporate Brutalist style (Heavy 4px black borders, neon yellow background).
