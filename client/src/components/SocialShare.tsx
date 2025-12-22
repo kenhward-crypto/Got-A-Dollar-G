@@ -1,4 +1,4 @@
-import { Share2, Facebook, MessageCircle, Mail } from "lucide-react";
+import { Share2, Facebook, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function SocialShare() {
@@ -34,13 +34,6 @@ export function SocialShare() {
       color: "bg-green-500 hover:bg-green-600",
       testId: "button-share-whatsapp",
     },
-    {
-      name: "Email",
-      icon: Mail,
-      url: `mailto:?subject=${encodeURIComponent("I Wasted $1 on WastedBucks")}&body=${encodeURIComponent(shareText + "\n\n" + shareUrl)}`,
-      color: "bg-gray-600 hover:bg-gray-700",
-      testId: "button-share-email",
-    },
   ];
 
   return (
@@ -58,7 +51,6 @@ export function SocialShare() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={(e) => {
-                if (share.name === "Email") return;
                 e.preventDefault();
                 window.open(share.url, "_blank", "width=600,height=400");
               }}

@@ -41,7 +41,6 @@ export default function Terms() {
                 <ul className="list-disc list-inside space-y-2 ml-4">
                   <li>A brief animation displayed on your screen</li>
                   <li>The triggering of a server-side event</li>
-                  <li>An attempt to send notification emails (if email addresses were provided)</li>
                   <li>Your name and reason appearing on the Wall of Shame (if provided)</li>
                 </ul>
                 <p className="font-bold text-[#FFFF00]">
@@ -80,12 +79,11 @@ export default function Terms() {
               <div className="text-white/80 space-y-4">
                 <p>
                   Payment is for the <strong>triggering of a server-side event</strong> (the attempt 
-                  to send an email and the attempt to render an animation). We do not guarantee:
+                  to render an animation). We do not guarantee:
                 </p>
                 <ul className="list-disc list-inside space-y-2 ml-4">
                   <li>Playback on all devices or browsers</li>
                   <li>Performance at all connection speeds</li>
-                  <li>Successful delivery of notification emails</li>
                   <li>That you will actually see or experience the animation</li>
                 </ul>
                 <p className="mt-4 p-4 bg-black border-4 border-[#FFFF00] font-bold">
@@ -95,29 +93,6 @@ export default function Terms() {
               </div>
             </section>
 
-            {/* Email Policy */}
-            <section className="border-4 border-[#FFFF00] p-6 md:p-8">
-              <div className="flex items-center gap-3 mb-4">
-                <Mail className="w-6 h-6 text-[#FFFF00]" />
-                <h2 className="text-2xl font-black text-[#FFFF00] uppercase">
-                  Email Dedication Policy
-                </h2>
-              </div>
-              <div className="text-white/80 space-y-4">
-                <p>
-                  If you provide email addresses during checkout:
-                </p>
-                <ul className="list-disc list-inside space-y-2 ml-4">
-                  <li>You confirm you have a personal relationship with any third-party recipient</li>
-                  <li>You acknowledge this is a one-time joke email, not a subscription</li>
-                  <li>You accept responsibility if the recipient marks the email as spam</li>
-                </ul>
-                <p>
-                  Every email sent includes a clear footer stating: "You received this because 
-                  [User Name] paid $1.00 to annoy you. This is a one-time joke email."
-                </p>
-              </div>
-            </section>
 
             {/* Refund Policy */}
             <section className="border-4 border-[#FFFF00] p-6 md:p-8 bg-[#FFFF00]">

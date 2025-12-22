@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { useMutation } from "@tanstack/react-query";
 import { useLocation } from "wouter";
-import { DollarSign, Send, AlertTriangle, Check, Loader2 } from "lucide-react";
+import { DollarSign, AlertTriangle, Check, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -13,7 +13,6 @@ import { useToast } from "@/hooks/use-toast";
 const REASON_PLACEHOLDERS = [
   "I have more money than sense",
   "Testing if my card still works",
-  "I wanted to annoy my ex via email",
   "I'm proving a point to someone",
   "My financial advisor recommended this",
   "It's cheaper than therapy",
