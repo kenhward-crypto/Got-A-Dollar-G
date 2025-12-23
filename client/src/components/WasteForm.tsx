@@ -129,7 +129,7 @@ export function WasteForm() {
         <div className="flex items-start gap-3 p-4 bg-foreground text-background border-4 border-foreground">
           <AlertTriangle className="w-5 h-5 flex-shrink-0 mt-0.5" />
           <p className="text-xs">
-            <strong>DISCLAIMER:</strong> You are paying $1.00 for a one-time 10-second digital performance. 
+            <strong>DISCLAIMER:</strong> You are paying $1.00 for one-time access to the Thank You page. 
             You will NOT receive a file, service of value, or tax receipt. 
             You are literally throwing money away. No refunds.
           </p>

@@ -27,7 +27,7 @@ export function HeroSection() {
                 The Proposition
               </h2>
               <p className="text-sm md:text-base opacity-90">
-                Pay <strong>$1.00</strong> for a one-time 10-second digital performance. 
+                Pay <strong>$1.00</strong> for one-time access to the Thank You page. 
                 You will not receive a file, a service of value, or a tax receipt. 
                 You are literally throwing money away. 
                 <span className="block mt-2 italic">

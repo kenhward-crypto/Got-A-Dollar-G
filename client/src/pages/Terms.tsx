@@ -36,11 +36,11 @@ export default function Terms() {
               <div className="text-white/80 space-y-4">
                 <p>
                   By clicking "WASTE $1.00", you are paying <strong className="text-[#FFFF00]">$1.00 USD</strong> for 
-                  a one-time, 10-second digital performance. This performance consists of:
+                  one-time access to the Thank You page. This includes:
                 </p>
                 <ul className="list-disc list-inside space-y-2 ml-4">
-                  <li>A brief animation displayed on your screen</li>
-                  <li>The triggering of a server-side event</li>
+                  <li>Triggering of the Success event</li>
+                  <li>Redirection to a unique Thank You page</li>
                   <li>Your name and reason appearing on the Wall of Shame (if provided)</li>
                 </ul>
                 <p className="font-bold text-[#FFFF00]">
@@ -68,26 +68,26 @@ export default function Terms() {
               </div>
             </section>
 
-            {/* As-Is Performance Clause */}
+            {/* As-Is Clause */}
             <section className="border-4 border-[#FFFF00] p-6 md:p-8">
               <div className="flex items-center gap-3 mb-4">
                 <AlertTriangle className="w-6 h-6 text-[#FFFF00]" />
                 <h2 className="text-2xl font-black text-[#FFFF00] uppercase">
-                  "As-Is" Performance Clause
+                  "As-Is" Clause
                 </h2>
               </div>
               <div className="text-white/80 space-y-4">
                 <p>
-                  Payment is for the <strong>triggering of a server-side event</strong> (the attempt 
-                  to render an animation). We do not guarantee:
+                  Payment is for the <strong>triggering of the Success event and redirection to the Thank You page</strong>. 
+                  We do not guarantee:
                 </p>
                 <ul className="list-disc list-inside space-y-2 ml-4">
-                  <li>Playback on all devices or browsers</li>
+                  <li>The Thank You page will load on all devices or browsers</li>
                   <li>Performance at all connection speeds</li>
-                  <li>That you will actually see or experience the animation</li>
+                  <li>That the animation will load or display properly</li>
                 </ul>
                 <p className="mt-4 p-4 bg-black border-4 border-[#FFFF00] font-bold">
-                  No refunds will be issued for "missing" the animation. The value is in the 
+                  No refunds will be issued if the page or animation doesn't load. The value is in the 
                   <span className="text-[#FFFF00]"> act of wasting the dollar</span>, not the viewing of the content.
                 </p>
               </div>
@@ -129,7 +129,7 @@ export default function Terms() {
               </h2>
               <div className="text-white/70 text-sm space-y-4">
                 <p>
-                  WastedBucks is an entertainment website offering digital performances. 
+                  GOT A DOLLAR G is an entertainment website offering one-time access to a Thank You page. 
                   We make no claims about the usefulness, value, or quality of what you receive. 
                   By using this service, you agree that you're doing so voluntarily and with 
                   full understanding that you're wasting your money.
