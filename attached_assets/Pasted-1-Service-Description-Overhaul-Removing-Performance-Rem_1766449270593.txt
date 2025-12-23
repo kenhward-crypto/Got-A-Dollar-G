@@ -1,0 +1,19 @@
+1. Service Description Overhaul (Removing "Performance"):
+•	Remove all references to a "digital performance," "service," or "content playback."
+•	Replace these with: "One-time access to the Thank You page".
+•	Update the Terms to reflect that the $1.00 fee is for the triggering of the 'Success' event and redirection to a Thank You page.
+2. The "About" Page (/about):
+•	Headline: WHY THE 'G'?
+•	Content: "GOT A DOLLAR G is the internet's premier destination for intentional financial inefficiency. We realized people spend millions on 'convenience fees' and 'premium subscriptions' they never use. We decided to be more honest. You give us $1.00. We redirect you to a page where a money bag dances for 20 seconds. No hidden fees, no recurring subs, just an honest waste of money. The 'G' stands for whatever you want—Genius, Giga-waste, or just a friendly 'Got a dollar, G?'"
+3. Legal & Compliance Section (/legal):
+•	Create a single /legal page. Ensure footer links for "Terms," "Privacy Policy," and "Refund Policy" use ID anchors (e.g., /legal#privacy) to point to specific sections.
+•	Terms & Conditions: Update the "What You're Paying For" section: "By clicking 'WASTE $1.00', you are paying $1.00 USD to be redirected to a unique 'Thank You' page featuring a 20-second animation. The value is in the act of wasting the dollar. Once the redirection occurs, the transaction is complete."
+•	As-Is Clause: "We do not guarantee the animation will load on all browsers. The 'product' is the redirection itself. No refunds will be issued if you find the animation underwhelming or if you close your browser too early."
+•	Privacy Policy: "We only collect the name you provide for the Wall of Shame. Payment info is handled by Stripe. We don't store or sell your data because we have no use for it."
+•	Refund Policy: "There are no refunds. By completing the payment, you acknowledge that you receive immediate access to the Thank You page and waive any right to a 'cooling-off' period under digital consumer laws."
+•	Contact: "For questions or existential crises, please direct your thoughts to the void. We are busy wasting your dollar."
+4. SEO & Footer Requirements:
+•	Set Metadata: "GOT A DOLLAR G - The most transparently useless purchase on the internet. Spend $1.00, get a Thank You page. Proudly wasting money since 2025."
+•	Stripe Compliance: Ensure all legal links are clearly visible in the footer and lead to the relevant sections to pass automated account reviews.
+5. Visual Style:
+•	Maintain Corporate Brutalist style (4px black borders, neon yellow background). Add a "Back to the Portal" button to the About and Legal pages.
